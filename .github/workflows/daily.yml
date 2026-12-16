@@ -1,0 +1,38 @@
+name: Morning watch
+on:
+  schedule:
+    - cron: "40 10 * * *"   # 10:40 UTC daily, before the US team starts
+  workflow_dispatch:
+    inputs:
+      as_of:
+        description: "Date to run as, e.g. 2026-10-13 (blank = today)"
+        default: "2026-10-13"
+permissions:
+  contents: write
+concurrency: morning-watch
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - name: Check every account
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+          # The supplied data ends Oct 12, 2026. Scheduled runs replay Oct 13 until live exports replace it.
+          # KNOWN LIMIT: while this is fixed, a green run says nothing about today and the live crawl does not run.
+          # To go live, replace the date with empty quotes here and in the as_of default above.
+          AS_OF: ${{ inputs.as_of || vars.AS_OF || '2026-10-13' }}
+        run: python run.py run --as-of "$AS_OF"  # an empty date means today
+      - name: Remember open incidents
+        if: always()
+        run: |
+          git config user.name "morning-watch"
+          git config user.email "morning-watch@users.noreply.github.com"
+          git add -f state.json && git commit -m "Update open incidents" && git push || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: digest, path: out/ }
