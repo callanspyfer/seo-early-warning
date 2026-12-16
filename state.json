@@ -1,0 +1,105 @@
+{
+  "open": {
+    "fieldstone|Solutions": {
+      "first_seen": "2026-09-14",
+      "severity": "critical",
+      "cause": "noindex",
+      "acked": false,
+      "escalated": true,
+      "clear": 0,
+      "pages": [
+        "https://www.fieldstonehr.com/solutions/applicant-tracking",
+        "https://www.fieldstonehr.com/solutions/benefits-administration",
+        "https://www.fieldstonehr.com/solutions/employee-self-service",
+        "https://www.fieldstonehr.com/solutions/hr-compliance",
+        "https://www.fieldstonehr.com/solutions/hr-reporting",
+        "https://www.fieldstonehr.com/solutions/mid-market-hr",
+        "https://www.fieldstonehr.com/solutions/multi-state-payroll",
+        "https://www.fieldstonehr.com/solutions/onboarding",
+        "https://www.fieldstonehr.com/solutions/payroll",
+        "https://www.fieldstonehr.com/solutions/performance-management",
+        "https://www.fieldstonehr.com/solutions/pto-tracking",
+        "https://www.fieldstonehr.com/solutions/small-business-hr",
+        "https://www.fieldstonehr.com/solutions/time-tracking",
+        "https://www.fieldstonehr.com/solutions/workforce-planning"
+      ],
+      "baseline_end": "2026-09-07"
+    },
+    "fieldstone|Compare": {
+      "first_seen": "2026-09-27",
+      "severity": "critical",
+      "cause": "self-competition",
+      "acked": false,
+      "escalated": true,
+      "clear": 0,
+      "pages": [],
+      "baseline_end": "2026-09-21"
+    },
+    "sim_02|Compare": {
+      "first_seen": "2026-09-07",
+      "severity": "critical",
+      "cause": "noindex",
+      "acked": false,
+      "escalated": true,
+      "clear": 0,
+      "pages": [
+        "https://www.brightwell.example.com/compare/vs-acme",
+        "https://www.brightwell.example.com/compare/vs-orbit",
+        "https://www.brightwell.example.com/compare/vs-zenith"
+      ],
+      "baseline_end": "2026-09-01"
+    },
+    "sim_05|LEADS": {
+      "first_seen": "2026-09-28",
+      "severity": "critical",
+      "cause": "leads only",
+      "acked": false,
+      "escalated": true,
+      "clear": 0,
+      "pages": [],
+      "baseline_end": "2026-09-18"
+    },
+    "sim_08|SITEWIDE": {
+      "first_seen": "2026-09-21",
+      "severity": "warning",
+      "cause": "sitewide",
+      "acked": false,
+      "escalated": true,
+      "clear": 0,
+      "pages": [],
+      "baseline_end": "2026-09-14"
+    },
+    "sim_11|Compare": {
+      "first_seen": "2026-09-22",
+      "severity": "critical",
+      "cause": "self-competition",
+      "acked": false,
+      "escalated": true,
+      "clear": 0,
+      "pages": [],
+      "baseline_end": "2026-09-16"
+    },
+    "sim_14|Blog": {
+      "first_seen": "2026-09-19",
+      "severity": "warning",
+      "cause": "unexplained",
+      "acked": false,
+      "escalated": true,
+      "clear": 0,
+      "pages": [],
+      "baseline_end": "2026-09-14"
+    },
+    "sim_17|Pricing": {
+      "first_seen": "2026-10-02",
+      "severity": "critical",
+      "cause": "unexplained",
+      "acked": false,
+      "escalated": true,
+      "clear": 0,
+      "pages": [],
+      "baseline_end": "2026-09-26"
+    }
+  },
+  "crawl": {},
+  "unsent": []
+}
