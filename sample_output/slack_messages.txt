@@ -1,0 +1,131 @@
+:red_circle: OPEN SINCE SEP 14: Fieldstone, Solutions (owner: Jordan)
+Pages were telling Google not to list them when last crawled on Oct 12 (strong).
+Do first: Open one of these pages now and confirm the noindex tag is still there. If it is, get it removed today, then request reindexing.
+- Solutions clicks, last 3 days: 96 vs 2,164 expected (-96%)
+- Average position: 4.6 to 8.0
+- Drop began: Sep 10
+- Change just before it: Sep 8, Fieldstone: Launched site redesign: new templates for Homepage, Pricing, Demo and Solutions pages
+- Crawl on Oct 12: 14 pages with noindex, e.g. https://www.fieldstonehr.com/solutions/payroll
+- Ranking page replaced on 14 tracked queries, e.g. "applicant tracking system for small business": /solutions/applicant-tracking to /blog/how-to-calculate-overtime
+- Flat in the same period: Blog, Homepage, Other, Pricing. That argues against a Google-wide cause.
+- Demo requests, last 7 days: 14 vs 81 expected
+- Estimated demos at risk per month: 168
+- Account: $14,000 a month, 60 days to renewal
+- Live crawl not run: this run is for Oct 13, 2026, not today
+- Crawl file from Oct 12, 2026 used, 1 day old
+
+------------------------------------------------------------
+
+:red_circle: OPEN SINCE SEP 27: Fieldstone, Compare (owner: Jordan)
+Our own new pages are competing with the page that used to rank (strong).
+Do first: Stop publishing on these topics. Merge the new posts into the page that used to rank, with 301 redirects.
+- Compare clicks, last 3 days: 292 vs 1,071 expected (-73%)
+- Average position: 3.2 to 9.3
+- Drop began: Sep 24
+- Change just before it: Sep 22, LinkGraph: Content sprint started: new blog posts, topics from keyword tool
+- Ranking page replaced on 9 tracked queries, e.g. "bamboohr alternatives": /compare/fieldstone-vs-bamboohr to /blog/best-bamboohr-alternatives-2026
+- Flat in the same period: Blog, Homepage, Other, Pricing. That argues against a Google-wide cause.
+- Demo requests, last 7 days: 14 vs 81 expected
+- Estimated demos at risk per month: 68
+- Account: $14,000 a month, 60 days to renewal
+- Live crawl not run: this run is for Oct 13, 2026, not today
+- Crawl file from Oct 12, 2026 used, 1 day old
+
+------------------------------------------------------------
+
+:red_circle: OPEN SINCE SEP 28: Eastlake Dental, Demo requests (owner: CSM 2)
+Demo requests fell but traffic did not (strong).
+Do first: Traffic is normal, so test the demo form and its tracking by hand before touching SEO.
+- Drop began: Sep 21 or later
+- Demo requests, last 7 days: 0 vs 34 expected
+- Estimated demos at risk per month: 145
+- Account: $8,000 a month, 320 days to renewal
+- Live crawl not run: this run is for Oct 13, 2026, not today
+- Crawl file from Oct 12, 2026 used, 1 day old
+
+------------------------------------------------------------
+
+:red_circle: OPEN SINCE SEP 7: Brightwell Clinics, Compare (owner: CSM 3)
+Pages were telling Google not to list them when last crawled on Oct 12 (strong).
+Do first: Open one of these pages now and confirm the noindex tag is still there. If it is, get it removed today, then request reindexing.
+- Compare clicks, last 3 days: 47 vs 961 expected (-95%)
+- Average position: 3.6 to 7.1
+- Drop began: Sep 4
+- Change just before it: Sep 1, Client: Launched new Compare page template
+- Crawl on Oct 12: 3 pages with noindex, e.g. https://www.brightwell.example.com/compare/vs-acme
+- Ranking page replaced on 3 tracked queries, e.g. "acme alternatives": /compare/vs-acme to /blog/how-to-plan-intake
+- Flat in the same period: Blog, Homepage, Other, Pricing, Solutions. That argues against a Google-wide cause.
+- Demo requests, last 7 days: 52 vs 75 expected
+- Estimated demos at risk per month: 83
+- Account: $6,000 a month, 273 days to renewal
+- Live crawl not run: this run is for Oct 13, 2026, not today
+- Crawl file from Oct 12, 2026 used, 1 day old
+
+------------------------------------------------------------
+
+:red_circle: OPEN SINCE SEP 22: Kestrel Travel, Compare (owner: CSM 4)
+Our own new pages are competing with the page that used to rank (strong).
+Do first: Stop publishing on these topics. Merge the new posts into the page that used to rank, with 301 redirects.
+- Compare clicks, last 3 days: 305 vs 1,002 expected (-70%)
+- Average position: 3.6 to 9.1
+- Drop began: Sep 19
+- Change just before it: Sep 17, Agency: 12 new blog posts published
+- Ranking page replaced on 3 tracked queries, e.g. "acme alternatives": /compare/vs-acme to /blog/acme-alternatives-list
+- Flat in the same period: Blog, Homepage, Other, Pricing, Solutions. That argues against a Google-wide cause.
+- Demo requests, last 7 days: 28 vs 30 expected
+- Estimated demos at risk per month: 21
+- Account: $9,000 a month, 180 days to renewal
+- Live crawl not run: this run is for Oct 13, 2026, not today
+- Crawl file from Oct 12, 2026 used, 1 day old
+
+------------------------------------------------------------
+
+:red_circle: OPEN SINCE OCT 2: Quarry Supplies, Pricing (owner: CSM 2)
+Cause not confirmed yet (hunch).
+Do first: Run a live crawl of this section now: status, robots tag, canonical. Then compare to the last change below.
+- Pricing clicks, last 3 days: 39 vs 394 expected (-90%)
+- Average position: 3.2 to 9.1
+- Drop began: Sep 29
+- Change just before it: Sep 27, Client: Changed Pricing redirect rules
+- Crawl on Oct 12: 1 page with status 301, e.g. https://www.quarry.example.com/pricing
+- Flat in the same period: Blog, Compare, Homepage, Other, Solutions. That argues against a Google-wide cause.
+- Demo requests, last 7 days: 16 vs 24 expected
+- Estimated demos at risk per month: 2
+- Account: $9,000 a month, 102 days to renewal
+- Live crawl not run: this run is for Oct 13, 2026, not today
+- Crawl file from Oct 12, 2026 used, 1 day old
+
+------------------------------------------------------------
+
+:large_yellow_circle: OPEN SINCE SEP 21: Harbor Lending, Whole site (owner: Jordan)
+The whole site moved, so an update, tracking or demand is possible (hunch).
+Do first: Most sections moved together. Check tracking and demand first, then the Google Search Status Dashboard.
+- Sections down: Blog, Compare, Homepage, Other, Pricing, Solutions (average -30%)
+- Drop began: Sep 17
+- Demo requests, last 7 days: 32 vs 38 expected
+- Account: $10,000 a month, 288 days to renewal
+- Live crawl not run: this run is for Oct 13, 2026, not today
+- Crawl file from Oct 12, 2026 used, 1 day old
+
+------------------------------------------------------------
+
+:large_yellow_circle: OPEN SINCE SEP 19: Northgate Storage, Blog (owner: CSM 3)
+Cause not confirmed yet (hunch).
+Do first: Run a live crawl of this section now: status, robots tag, canonical. Then compare to the last change below.
+- Blog clicks, last 3 days: 1,199 vs 2,151 expected (-44%)
+- Average position: 11.8 to 14.8
+- Drop began: Sep 19
+- Flat in the same period: Compare, Homepage, Other, Pricing, Solutions. That argues against a Google-wide cause.
+- Demo requests, last 7 days: 59 vs 68 expected
+- Estimated demos at risk per month: 18
+- Account: $6,000 a month, 145 days to renewal
+- Live crawl not run: this run is for Oct 13, 2026, not today
+- Crawl file from Oct 12, 2026 used, 1 day old
+
+------------------------------------------------------------
+
+:information_source: LIVE CRAWL NOT RUN on 20 accounts (this run is for Oct 13, 2026, not today): Fieldstone, Alder Payroll, Brightwell Clinics, Cobalt Freight, Dunmore Legal, Eastlake Dental, Ferrous Metals, Greyfin Analytics, Harbor Lending, Inkwell Print, Juniper Security, Kestrel Travel, Lumen Learning, Marlow Interiors, Northgate Storage, Oakline Insurance, Pinebrook Software, Quarry Supplies, Redwing Logistics, Saltmarsh Hotels
+A quiet account in this list is not an all clear for noindex.
+
+------------------------------------------------------------
+
