@@ -1,0 +1,21 @@
+id,name,csm,mrr,renewal,file,crawl_date,simulated
+fieldstone,Fieldstone,Jordan,14000,2026-12-12,fieldstone.xlsx,2026-10-12,no
+sim_01,Alder Payroll,CSM 2,10000,2027-02-19,sim_01.xlsx,2026-10-12,yes
+sim_02,Brightwell Clinics,CSM 3,6000,2027-07-13,sim_02.xlsx,2026-10-12,yes
+sim_03,Cobalt Freight,CSM 4,13000,2027-08-25,sim_03.xlsx,2026-10-12,yes
+sim_04,Dunmore Legal,Jordan,15000,2027-08-15,sim_04.xlsx,2026-10-12,yes
+sim_05,Eastlake Dental,CSM 2,8000,2027-08-29,sim_05.xlsx,2026-10-12,yes
+sim_06,Ferrous Metals,CSM 3,3000,2027-04-01,sim_06.xlsx,2026-10-12,yes
+sim_07,Greyfin Analytics,CSM 4,13000,2027-03-12,sim_07.xlsx,2026-10-12,yes
+sim_08,Harbor Lending,Jordan,10000,2027-07-28,sim_08.xlsx,2026-10-12,yes
+sim_09,Inkwell Print,CSM 2,6000,2027-08-17,sim_09.xlsx,2026-10-12,yes
+sim_10,Juniper Security,CSM 3,11000,2027-05-18,sim_10.xlsx,2026-10-12,yes
+sim_11,Kestrel Travel,CSM 4,9000,2027-04-11,sim_11.xlsx,2026-10-12,yes
+sim_12,Lumen Learning,Jordan,16000,2026-12-27,sim_12.xlsx,2026-10-12,yes
+sim_13,Marlow Interiors,CSM 2,10000,2027-07-08,sim_13.xlsx,2026-10-12,yes
+sim_14,Northgate Storage,CSM 3,6000,2027-03-07,sim_14.xlsx,2026-10-12,yes
+sim_15,Oakline Insurance,CSM 4,11000,2027-06-10,sim_15.xlsx,2026-10-12,yes
+sim_16,Pinebrook Software,Jordan,15000,2026-12-08,sim_16.xlsx,2026-10-12,yes
+sim_17,Quarry Supplies,CSM 2,9000,2027-01-23,sim_17.xlsx,2026-10-12,yes
+sim_18,Redwing Logistics,CSM 3,9000,2027-06-28,sim_18.xlsx,2026-10-12,yes
+sim_19,Saltmarsh Hotels,CSM 4,16000,2027-08-09,sim_19.xlsx,2026-10-12,yes
