@@ -1,7 +1,9 @@
 import http.server
+import io
 import json
 import threading
 import unittest
+from unittest import mock
 from pathlib import Path
 import sys
 import pandas as pd
@@ -66,6 +68,24 @@ class AiGuard(unittest.TestCase):
     def test_clean_draft_is_used(self):
         _, text, writer = explain.write(ACCT, self.inc, self.view, caller=lambda p: "What we know: pages are blocked.")
         self.assertEqual(writer, "AI, number-checked")
+
+    def test_list_numbers_are_not_treated_as_data(self):
+        _, text, writer = explain.write(ACCT, self.inc, self.view,
+                                        caller=lambda p: "Check first\n1. The tag.\n2. The template.\n5) The sitemap.")
+        self.assertEqual(writer, "AI, number-checked")
+        self.assertIn("2. The template.", text)
+
+    def test_invented_number_inside_a_list_is_still_rejected(self):
+        _, _, writer = explain.write(ACCT, self.inc, self.view, caller=lambda p: "1. You lost 98765 demos.")
+        self.assertIn("rejected", writer)
+
+    def test_cut_off_draft_is_not_sent(self):
+        reply = json.dumps({"stop_reason": "max_tokens", "content": [{"type": "text", "text": "Half a sen"}]}).encode()
+        with mock.patch.dict("os.environ", {"ANTHROPIC_API_KEY": "test"}), \
+                mock.patch("urllib.request.urlopen", return_value=io.BytesIO(reply)):
+            _, text, writer = explain.write(ACCT, self.inc, self.view)
+        self.assertIn("DraftCutOff", writer)
+        self.assertNotIn("Half a sen", text)
 
     def test_ai_outage_does_not_block_the_alert(self):
         def boom(p): raise TimeoutError
