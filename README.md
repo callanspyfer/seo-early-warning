@@ -19,11 +19,12 @@ Connecting Search Console needs Google access for each client and has not been b
 ```
 pip install -r requirements.txt
 python run.py replay                      # Fieldstone day by day, about 5 seconds
+rm -f state.json                          # forget alerts already sent, so the next command shows them all
 python run.py run --as-of 2026-10-13      # full morning check across 20 accounts, first run about 30 seconds
 python run.py gate --account fieldstone --titles data/fieldstone_sprint_topics.txt --before 2026-09-22
 python run.py scorecard                   # every account, alert vs truth, about 30 seconds
 python run.py crawl --urls my_urls.txt    # one-off live check of any list of URLs
-python -m unittest discover -s tests      # 27 tests, about a minute
+python -m unittest discover -s tests      # 30 tests, about a minute
 ```
 
 `my_urls.txt` is an example with one safe public page, https://example.com/. Replace it with the client's own pages, one full URL per line.
@@ -64,7 +65,7 @@ Each morning it then reads every listed page and compares it with the last check
 
 ## Where AI is used, and where it is not
 
-Detection is plain arithmetic, so the same data always gives the same alert. Claude reads the evidence plus the change log and account notes, and writes the brief. Every number in its draft is checked against the evidence. If it invents one, the draft is thrown out and the template is sent. If the AI is down, the alert still goes out. If Slack rejects a message, the run carries on, the message is kept in `state.json`, and it goes out first next time.
+Detection is plain arithmetic, so the same data always gives the same alert. Claude reads the evidence plus the change log and account notes, and writes the brief. Every number in its draft is checked against the evidence. If it uses one that is not there, or the draft is cut off, the draft is thrown out and the template is sent. If the AI is down, the alert still goes out. If Slack rejects a message, the run carries on, the message is kept in `state.json`, and it goes out first next time.
 
 ## What to know before trusting it
 
@@ -75,4 +76,5 @@ Detection is plain arithmetic, so the same data always gives the same alert. Cla
 - **The crawl reads the HTML the server sends.** It does not see a noindex added by JavaScript, or pages blocked in robots.txt.
 - **Holiday weeks will raise false alarms.** A 35% drop across every section for one week set off a sitewide alert on all 19 simulated accounts.
 - **Very slow declines can be missed.** About 0.25% a day (13% over 8 weeks) raised no alert in testing.
-- **Not tested:** real Slack, real Claude-written messages, the GitHub schedule, and crawling real client sites. Slack and the crawl were tested on local servers.
+- **Claude's messages have been tested live, once fixed.** On the first real run the number check wrongly rejected 5 of 8 drafts, because it read "2." in a numbered list as a made-up figure, and both Fieldstone messages were cut off. After the fix, 7 of 8 were sent and 1 was rejected. `sample_output/digest.html` is that run. The check only covers numbers written as digits, so a CSM should read every client message before sending it.
+- **Not tested:** real Slack and crawling real client sites. Both were tested on local servers. The GitHub schedule has run.
